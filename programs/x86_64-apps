@@ -5641,6 +5641,7 @@
 ◆ mdl : MDL wallet.
 ◆ mdpad : A lightweight Markdown editor built on Tauri v2 + React + CodeMirror provides real-time preview, file management, and rich editing capabilities.
 ◆ mdsilo-app : Lightweight Knowledge Base and Feed Reader.
+◆ mdv : The undisputed (because nobody asked) offline Markdown reader for lots of people. Turn the act of trying to find words amidst markup symbols into reading a document how it was intended.
 ◆ mdview : Application that renders and displays Markdown files.
 ◆ measur : Energy efficiency calculation app for use with industrial equipment.
 ◆ measurelab : DIY tools for generating test signals and measuring harmonic distortion. Built together with AI. Feel free to use, modify, and experiment.
